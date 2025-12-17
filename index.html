@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" href="img/favicon.png" />
+    <link rel="apple-touch-icon" href="img/apple-touch-icon.png" />
+    <link rel="manifest" href="manifest.webmanifest" />
+
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="queries.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Serif+Text:ital@0;1&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+      rel="stylesheet"
+    />
+    <title>Agnes Portfolio</title>
+  </head>
+  <body>
+    <header class="header" id="home">
+      <div class="main-nav">
+        <nav class="nav">
+          <div>
+            <img class="logo" src="img/icons8-art-64.png" />
+          </div>
+          <ul class="nav__links main-nav-list">
+            <li><a class="nav__link" href="#home">Home</a></li>
+            <li><a class="nav__link" href="#section--1">Projects</a></li>
+            <li>
+              <a
+                class="nav__link nav__link--btn btn--show--modal"
+                href="#contact"
+                >Contact Me</a
+              >
+            </li>
+          </ul>
+        </nav>
+      </div>
+
+      <button class="btn-mobile-nav">
+        <ion-icon class="icon-mobile-nav" name="menu-outline"></ion-icon>
+        <ion-icon class="icon-mobile-nav" name="close-outline"></ion-icon>
+      </button>
+
+      <div class="flex-container">
+        <h1>
+          I'm Agnes a
+          <span class="highlight">Web Developer</span>
+          . I build and design Fun or Serious websites for your businesses and
+          organizations.
+          <p class="more">Contact Me and have your website ready in no time.</p>
+        </h1>
+        <div class="container">
+          <img class="img" src="img/Ag-img.png" />
+          <!-- <img class="icon" src="img/icons8-heart-48.png" /> -->
+        </div>
+      </div>
+      <div class="btn--3">
+        <a class="btn--1" href="#contact">Contact Me</a>
+        <a class="btn--2" href="#section--1">Projects</a>
+      </div>
+    </header>
+    <main>
+      <section class="section-three" id="section--1">
+        <div class="projects">
+          <h2>Projects</h2>
+          <hr />
+          <div class="features">
+            <img
+              src="img/img-1.png"
+              data-src="img/img-1.png"
+              class="features__img lazy-img"
+            />
+            <div class="features__feature">
+              <div class="features__icon">
+                <svg>
+                  <use xlink:href="img/icons.svg#icon-monitor"></use>
+                </svg>
+              </div>
+              <h5 class="features__header">
+                <a
+                  href="https://albertaggie89-eng.github.io/prideGarden/"
+                  class="links"
+                  >Pride Garden</a
+                >
+              </h5>
+              <p>
+                Pride Garden is a beautiful hotel situated in Calabar, Cross
+                River State Nigeria. From this hotel you have access to one of
+                the most beautiful cities and also the capital of Cross River
+                State.
+              </p>
+            </div>
+
+            <div class="features__feature">
+              <div class="features__icon">
+                <svg></svg>
+              </div>
+              <h5 class="features__header">Larrani Media</h5>
+              <p>
+                Larrani Media is a brilliant start-up founded by a young CEO, it
+                connects you with the best media minds and at an affordable
+                rate.
+              </p>
+            </div>
+            <img
+              src="img/img-2.png"
+              data-src="img/img-2.png"
+              alt="Plant"
+              class="features__img lazy-img"
+            />
+
+            <img
+              src="img/img-3.png"
+              data-src="img/img-3.png"
+              alt="Credit card"
+              class="features__img lazy-img"
+            />
+            <div class="features__feature">
+              <div class="features__icon">
+                <svg>
+                  <use xlink:href="img/icons.svg#icon-credit-card"></use>
+                </svg>
+              </div>
+              <h5 class="features__header">
+                <a
+                  href="https://albertaggie89-eng.github.io/omnifood/"
+                  class="links"
+                  >Omnifood</a
+                >
+              </h5>
+              <p>
+                Omnifood is a food delivery Organization, that hand delivers you
+                food at anytime of the day at an affordable rate. You never have
+                to cook again!
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--sign-up" id="contact">
+        <div class="section__title">
+          <h3 class="section__header">
+            Ready to Grow your business and organization. Contact Me now!
+          </h3>
+        </div>
+        <button class="btn btn--show-modal">Contact Me</button>
+      </section>
+
+      <footer class="footer">
+        <ul class="footer__nav">
+          <li class="footer__item">
+            <a class="footer__link" href="#">Home</a>
+          </li>
+          <li class="footer__item">
+            <a class="footer__link" href="#">Projects</a>
+          </li>
+          <li class="footer__item">
+            <a class="footer__link" href="#">Contact Me</a>
+          </li>
+        </ul>
+        <img src="img/icons8-art-64.png" alt="Logo" class="footer__logo" />
+        <p class="footer__copyright">
+          <a
+            class="footer__link twitter-link"
+            target="_blank"
+            href="https:twitter.com/AgIncognito"
+            >Agnes Albert Ekanem</a
+          >. Copyright &copy; <span class="year">2025</span> Agnes | All Rights
+          Reserved.
+        </p>
+      </footer>
+
+      <div class="modal hidden">
+        <button class="btn--close-modal">&times;</button>
+        <h2 class="modal__header">
+          Have your <br />
+          <span class="highlight">Website</span>
+          ready now!
+        </h2>
+        <form
+          class="modal__form"
+          action="https://formspree.io/f/manlyzao"
+          method="POST"
+        >
+          <label>First Name</label>
+          <input type="text" name="Firstname" />
+          <label>Last Name</label>
+          <input type="text" name="Lastname" />
+          <label>Email Address</label>
+          <input type="email" name="Email" />
+          <button class="btn" type="submit">Next step &rarr;</button>
+
+          <!-- <input type="submit" value="Send Message" class="btn" /> -->
+        </form>
+      </div>
+      <div class="overlay hidden"></div>
+    </main>
+    <script src="script.js"></script>
+    <script
+      type="module"
+      src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"
+    ></script>
+    <script
+      nomodule
+      src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"
+    ></script>
+  </body>
+</html>
